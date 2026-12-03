@@ -56,6 +56,16 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 - `input-guard` 和 `hotkey-daemon` 需要管理员权限。
 - 这些脚本只对本机生效，不联网、不写日志（原目录里的 `.log` 已经在 `.gitignore` 里）。
 
+## 相关项目
+
+同系列的独立小工具，每个都能单独用：
+
+| 项目 | 干什么 |
+| --- | --- |
+| [habit-log](https://github.com/MJJ01282007/habit-log) | 自律记录 + 局域网面板（依赖 localnet-kit） |
+
+本项目的定位：一键黑屏/息屏 + 热键守护工具集。
+
 ## License
 
 MIT
